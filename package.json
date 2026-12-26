@@ -1,0 +1,23 @@
+{
+  "name": "llm-rate-limit-guard",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js 18+ per-user LLM cost budget, fair-use cap, automatic mini/Flash downgrade routing & RPM burst limiter to protect AI SaaS gross margins.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/guard.test.mjs",
+    "demo": "node examples/whale-protection-demo.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "llm",
+    "ai-saas",
+    "rate-limit",
+    "cost-control",
+    "token-budget",
+    "middleware",
+    "zero-dependencies"
+  ],
+  "license": "MIT"
+}
